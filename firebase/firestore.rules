@@ -5,9 +5,9 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
 
-    // Remplacez COLLER_UID_ICI par l'UID affiché sur la page admin.html
+    // UID du compte hôte (Firebase > Authentication > Utilisateurs)
     function hote() {
-      return request.auth != null && request.auth.uid == "COLLER_UID_ICI";
+      return request.auth != null && request.auth.uid == "Sdsdfxw5IAhub1YIkZomzOSQ1ZP2";
     }
 
     function demandeValide() {
