@@ -1,15 +1,12 @@
-/* ================= CONFIGURATION =================
-   Firebase > Paramètres du projet > Général > Vos applications > icône </>
-   Remplacez chaque valeur entre guillemets par celle de VOTRE projet.
-   N'utilisez pas la configuration du site LSPD.
-   Tant que ce n'est pas rempli, le site prépare un SMS à la place. */
+/* Configuration du projet Firebase du gîte, téléphone et capacité.
+   Ces valeurs sont publiques : la protection vient de firebase/firestore.rules. */
 const firebaseConfig = {
-  apiKey: "COLLER_ICI",
-  authDomain: "COLLER_ICI",
-  projectId: "COLLER_ICI",
-  storageBucket: "COLLER_ICI",
-  messagingSenderId: "COLLER_ICI",
-  appId: "COLLER_ICI"
+  apiKey: "AIzaSyAu-Obh7Bx_Gx8SE-oJ_zQw8cU3csdZFPU",
+  authDomain: "taniere-du-bois-du-loup.firebaseapp.com",
+  projectId: "taniere-du-bois-du-loup",
+  storageBucket: "taniere-du-bois-du-loup.firebasestorage.app",
+  messagingSenderId: "1061510115121",
+  appId: "1:1061510115121:web:007d66e8171e3e64fb8a10"
 };
 
 const TELEPHONE = "+32497362765";
