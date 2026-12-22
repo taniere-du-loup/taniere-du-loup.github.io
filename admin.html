@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Espace hôte, La tanière du bois du loup</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=1">
+</head>
+<body class="hote">
+<main>
+  <div class="barre"><h1>Espace hôte</h1><a href="index.html">Voir le site</a></div>
+  <p class="alerte" id="alerte" role="status">Chargement…</p>
+
+  <form id="connexion" hidden>
+    <label>Adresse e-mail<input id="email" type="email" autocomplete="username" required></label>
+    <label>Mot de passe<input id="mdp" type="password" autocomplete="current-password" required></label>
+    <button class="bouton">Se connecter</button>
+  </form>
+
+  <section id="refus" hidden>
+    <h2>Dernière étape</h2>
+    <p>Vous êtes connecté, mais ce compte n'est pas encore reconnu comme hôte. Copiez cet UID dans <code>firestore.rules</code> à la place de <code>COLLER_UID_ICI</code>, publiez les règles, puis rechargez la page.</p>
+    <p><strong id="uid"></strong></p>
+  </section>
+
+  <div id="panneau" hidden>
+    <h2>Demandes de séjour</h2>
+    <div id="demandes"></div>
+    <h2>Fermer ou rouvrir des dates</h2>
+    <p>Pour les séjours réservés ailleurs ou les jours de fermeture.</p>
+    <form id="blocage">
+      <div class="ligne">
+        <label>Première nuit<input id="du" type="date" required></label>
+        <label>Jour du départ<input id="au" type="date" required></label>
+      </div>
+      <button class="bouton" value="fermer">Fermer ces nuits</button>
+      <button class="bouton contour" value="rouvrir">Rouvrir ces nuits</button>
+    </form>
+    <h2>Nuits fermées à venir</h2>
+    <p id="fermees"></p>
+  </div>
+  <p style="margin-top:40px"><button class="bouton contour" id="sortir" type="button" hidden>Se déconnecter</button></p>
+</main>
+<script src="js/config.js?v=1"></script>
+<script src="js/admin.js?v=1"></script>
+</body>
+</html>
