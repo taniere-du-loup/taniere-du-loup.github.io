@@ -170,7 +170,7 @@ $("form").onsubmit = async e => {
   if (erreur) return;
 
   const sejour = `du ${enLettres(arrivee)} au ${enLettres(depart)} (${nuits()} nuit${nuits() > 1 ? "s" : ""}), pour ${nb} voyageur${nb > 1 ? "s" : ""}`;
-  const sms = `Bonjour, je souhaite séjourner à La tanière du bois du loup ${sejour}.${mot ? "\n\n" + mot : ""}\n\nEst-ce disponible, et à quel tarif ? Merci !\n${nom}, ${telephone}`;
+  const sms = `Bonjour, je souhaite séjourner à La tanière du loup ${sejour}.${mot ? "\n\n" + mot : ""}\n\nEst-ce disponible, et à quel tarif ? Merci !\n${nom}, ${telephone}`;
   if (!relie) return resultat("Votre message est prêt", sms, true);
 
   const bouton = $("#envoyer");

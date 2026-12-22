@@ -1,5 +1,5 @@
 rules_version = '2';
-// Règles du site La tanière du bois du loup.
+// Règles du site La tanière du loup.
 // À coller dans Firebase > Firestore Database > Règles (en remplaçant tout), puis « Publier ».
 // Tout ce qui n'est pas autorisé ici est refusé.
 service cloud.firestore {

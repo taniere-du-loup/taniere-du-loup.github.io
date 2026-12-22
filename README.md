@@ -1,4 +1,4 @@
-# La tanière du bois du loup
+# La tanière du loup
 
 ```
 index.html                site public
